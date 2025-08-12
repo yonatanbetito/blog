@@ -1,0 +1,78 @@
+body {
+  background-color: rgb(216, 228, 255);
+  height: 100hw;
+  width: 100vw;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  text-align: center;
+  margin: 15px;
+  font-size: large;
+}
+/* new */
+#myColo {
+  background: linear-gradient(to right, red, rgb(251, 41, 251));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#welcome {
+  text-align: center;
+}
+main {
+  gap: 10px;
+}
+section {
+  padding: 10px;
+}
+img {
+  width: 25px;
+  height: 25px;
+}
+#firstLine {
+  display: flex;
+  align-items: center;
+}
+p#inBlock::first-letter {
+  float: left;
+  font-size: 2em;
+  margin-right: 0.3em;
+  font-weight: bold;
+}
+#emoji {
+  width: 20%;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+h1.inBlock {
+  width: 80%;
+  min-width: 400px;
+}
+#gar {
+  width: 20px;
+  height: 20px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #000;
+}
+
+#gar:hover {
+  background-color: hsl(358, 73%, 65%);
+}
+fieldset {
+    margin-right: 25px;
+    margin-left: 10px;
+  border-radius: 10px;
+  gap: 50px;
+}
+fieldset:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+fieldset:has(#darg:checked) {
+  background: black;
+  color: white;
+}
